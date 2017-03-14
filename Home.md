@@ -3,5 +3,5 @@
 Come back latter for more information.
 
 ## Project information
-* [Datasheets](Datasheets.md)
-* [Pinout](Pinout.md)
+* [Datasheets](Datasheets)
+* [Pinout](Pinout)
