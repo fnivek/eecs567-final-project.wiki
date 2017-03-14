@@ -1,0 +1,5 @@
+* [Stm32f4discovery dev board](http://www.st.com/en/evaluation-tools/stm32f4discovery.html)
+* [Stm32f407vg uP](http://www.st.com/en/microcontrollers/stm32f407vg.html)
+* [Servos]()
+* [LED matrix]()
+* [Wii mote]()
