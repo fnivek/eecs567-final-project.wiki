@@ -13,3 +13,9 @@
 | PA2 | TIM2_CH3 | Shoulder servo pwm |
 | PA3 | TIM2_CH4 | Elbow servo pwm |
 | PA5 | TIM2_CH1 | Wrist servo pwm |
+
+## I2C Devices
+| Pin | Function | Connection |
+| :---: | :---: | :---: |
+| PB7 | I2C1_SDA | Wii Mote SDA and LED Matrix SDA |
+| PB8 | I2C1_SCL | Wii Mote SCL and LED Matrix SCL |
