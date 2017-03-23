@@ -6,6 +6,8 @@
 | PA11 | OTG_FS_DM | USB OTG |
 | PA12 | OTG_FS_DP | USB OTG |
 
+Usb uses the timer 3 peripheral for usb polling callbacks.
+
 ## Servos
 | Pin | Function | Connection |
 | :---: | :---: | :---: |
@@ -13,6 +15,8 @@
 | PA2 | TIM2_CH3 | Shoulder servo pwm |
 | PA3 | TIM2_CH4 | Elbow servo pwm |
 | PA5 | TIM2_CH1 | Wrist servo pwm |
+
+Servos use the timer 2 peripheral.
 
 ## I2C Devices
 | Pin | Function | Connection |
